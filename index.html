@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STARLITE - Laporan Follow Up Pelanggan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="flex h-screen overflow-hidden text-slate-800">
+
+    <!-- SIDEBAR -->
+    <aside class="w-64 bg-[#0f2952] text-white flex flex-col flex-shrink-0 transition-all duration-300" id="sidebar">
+        <!-- Logo Header -->
+        <div class="p-4 flex flex-col items-center border-b border-blue-900/50">
+            <div class="w-24 h-20 bg-slate-200 rounded-lg flex flex-col items-center justify-center shadow-inner mb-2">
+                <i class="fa-solid fa-star text-3xl text-[#0f2952] mb-1"></i>
+                <span class="text-[#0f2952] font-extrabold text-xs tracking-wider">STARLITE</span>
+            </div>
+            <p class="text-xs font-semibold text-blue-200 tracking-wide">Laporan Follow Up Pelanggan</p>
+        </div>
+
+        <!-- Info Mitra -->
+        <div class="px-4 py-3">
+            <div class="bg-[#163669] border border-blue-800/60 rounded-lg p-3">
+                <p class="text-[10px] font-bold text-blue-300 uppercase tracking-wider">MITRA</p>
+                <p class="text-xs font-bold text-white mt-0.5">IDKO ECO JAYA ENERGI</p>
+            </div>
+        </div>
+
+        <!-- Menu Navigasi -->
+        <nav class="flex-1 px-3 py-2 space-y-1 overflow-y-auto text-sm">
+            <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <i class="fa-solid fa-border-all w-4 text-center"></i>
+                <span>Dashboard Summary</span>
+            </a>
+
+            <div class="pt-3 pb-1 px-3">
+                <p class="text-[10px] font-bold text-blue-400 uppercase tracking-wider">FOLLOW UP PELANGGAN</p>
+            </div>
+
+            <!-- Menu Aktif -->
+            <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded-lg bg-white text-[#0f2952] font-semibold shadow-sm">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                    <span>Follow up Suspend</span>
+                </div>
+                <span class="bg-slate-200 text-slate-700 text-xs font-bold px-2 py-0.5 rounded-full">125</span>
+            </a>
+
+            <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2 h-2 rounded-full bg-purple-400"></span>
+                    <span class="truncate">Follow up Ready to Dismantle</span>
+                </div>
+                <span class="bg-blue-900/80 text-blue-200 text-xs px-2 py-0.5 rounded-full">1.892</span>
+            </a>
+
+            <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2 h-2 rounded-full bg-rose-500"></span>
+                    <span>Follow up Dismantled</span>
+                </div>
+                <span class="bg-blue-900/80 text-blue-200 text-xs px-2 py-0.5 rounded-full">526</span>
+            </a>
+
+            <div class="my-2 border-t border-blue-900/60"></div>
+
+            <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <i class="fa-solid fa-list-check w-4 text-center"></i>
+                <span>Hasil Follow Up</span>
+            </a>
+            <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <i class="fa-solid fa-chart-line w-4 text-center"></i>
+                <span>Analisis Tidak Berlangganan</span>
+            </a>
+            <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-wrench w-4 text-center"></i>
+                    <span>Instalasi & WO</span>
+                </div>
+                <span class="bg-blue-900/80 text-blue-200 text-xs px-2 py-0.5 rounded-full">10</span>
+            </a>
+            <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-blue-200 hover:bg-blue-900/50 hover:text-white transition">
+                <i class="fa-solid fa-trophy w-4 text-center"></i>
+                <span>Peringkat Mitra</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- KONTEN UTAMA -->
+    <div class="flex-1 flex flex-col overflow-hidden">
+        <!-- Top Navbar -->
+        <header class="bg-white border-b border-slate-200 px-6 py-3.5 flex items-center justify-between">
+            <div>
+                <h1 class="text-lg font-bold text-slate-800">Follow up Suspend</h1>
+                <p class="text-xs text-slate-500">Stasiun <span class="font-semibold text-slate-700" id="currentStationTitle">MARGASARI</span></p>
+            </div>
+            <div class="flex items-center gap-3">
+                <button class="relative p-2 text-slate-600 hover:bg-slate-100 rounded-lg border border-slate-200 transition">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="absolute -top-1 -right-1 bg-rose-500 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">4</span>
+                </button>
+                <button onclick="location.reload()" class="px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 transition">
+                    Muat ulang
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <main class="flex-1 overflow-y-auto p-6 space-y-6">
+            <!-- 3 Kartu Statistik -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <p class="text-[11px] font-bold text-slate-400 uppercase">DI STASIUN INI</p>
+                    <p class="text-2xl font-bold text-slate-800 mt-1" id="statTotal">16</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <p class="text-[11px] font-bold text-slate-400 uppercase">SUDAH DILAPORKAN</p>
+                    <p class="text-2xl font-bold text-emerald-600 mt-1" id="statReported">3</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                    <p class="text-[11px] font-bold text-slate-400 uppercase">BELUM DILAPORKAN</p>
+                    <p class="text-2xl font-bold text-amber-600 mt-1" id="statUnreported">13</p>
+                </div>
+            </div>
+
+            <!-- Filter & Action Bar -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                    <select id="stationFilter" onchange="renderCustomers()" class="bg-white border border-slate-300 text-slate-700 text-sm rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="MARGASARI">Stasiun MARGASARI</option>
+                        <option value="TEGAL">Stasiun TEGAL</option>
+                        <option value="SLAWI">Stasiun SLAWI</option>
+                    </select>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="relative">
+                        <i class="fa-solid fa-search absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                        <input type="text" id="searchInput" onkeyup="renderCustomers()" placeholder="Cari nama atau kode..." class="pl-8 pr-3 py-2 bg-white border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <button onclick="exportToCSV()" class="flex items-center gap-2 px-3.5 py-2 bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 text-xs font-semibold rounded-lg shadow-sm transition">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Download Excel stasiun</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Daftar Pelanggan -->
+            <div class="space-y-3" id="customerList">
+                <!-- Item pelanggan akan di-render lewat JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- MODAL LAPORAN FOLLOW UP (Sesuai Gambar) -->
+    <div id="followUpModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl overflow-hidden animate-fadeIn flex flex-col max-h-[92vh]">
+            
+            <!-- Modal Header -->
+            <div class="px-6 pt-5 pb-3 flex items-start justify-between">
+                <div>
+                    <p class="text-xs text-slate-500 font-medium">Laporan follow up</p>
+                    <h2 class="text-lg font-bold text-slate-900 mt-0.5" id="modalCustomerName">Anas Mustashim Billah</h2>
+                </div>
+                <button onclick="closeModal()" class="px-3 py-1.5 text-xs font-semibold text-slate-600 bg-white border border-slate-300 rounded-lg hover:bg-slate-100 transition flex items-center gap-1.5">
+                    <span>Tutup</span>
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body (Scrollable) -->
+            <div class="px-6 py-2 overflow-y-auto space-y-4">
+                
+                <!-- Kotak Detail Pelanggan -->
+                <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 grid grid-cols-2 gap-y-3 gap-x-4 text-xs">
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">KODE PELANGGAN</p>
+                        <p class="font-semibold text-slate-800 mt-0.5" id="modalCustomerCode">HA314</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">NOMOR HP</p>
+                        <a href="#" id="modalCustomerPhone" target="_blank" class="font-semibold text-emerald-600 hover:underline mt-0.5 inline-block">6285879433047</a>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">STASIUN</p>
+                        <p class="font-semibold text-slate-800 mt-0.5" id="modalCustomerStation">MARGASARI</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">STATUS PELANGGAN</p>
+                        <span class="inline-block mt-0.5 px-2.5 py-0.5 bg-amber-100 text-amber-700 font-bold text-[11px] rounded">SUSPEND</span>
+                    </div>
+                    <div class="col-span-2">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">TANGGAL ISOLIR</p>
+                        <p class="font-semibold text-slate-800 mt-0.5" id="modalIsolirDate">23 Nov 2026</p>
+                    </div>
+                </div>
+
+                <!-- Banner Biru Tua Follow Up Ke-1 -->
+                <div class="bg-[#0a2558] text-white px-4 py-2.5 rounded-lg text-xs font-semibold shadow-xs" id="modalFollowUpCount">
+                    Follow up ke-1
+                </div>
+
+                <!-- Form Input Laporan -->
+                <form id="followUpForm" onsubmit="submitReport(event)" class="space-y-4">
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-800 mb-2">Isi laporan follow up</h3>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1.5">Foto</label>
+                        
+                        <!-- 3 Kotak Upload Foto -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <!-- Foto 1: Screenshot Chat (Wajib) -->
+                            <label class="border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-xl p-3 flex flex-col items-center justify-center text-center cursor-pointer transition bg-slate-50/40 relative h-28 overflow-hidden">
+                                <input type="file" accept="image/*" required class="hidden" onchange="previewImage(this, 'prevChat')">
+                                <img id="prevChat" class="hidden absolute inset-0 w-full h-full object-cover">
+                                <span class="text-[11px] font-bold text-rose-500">Wajib</span>
+                                <span class="text-xs font-bold text-slate-800 mt-1">Screenshot chat</span>
+                                <span class="text-[10px] text-slate-400 mt-0.5">hasil follow up ke pelanggan</span>
+                            </label>
+
+                            <!-- Foto 2: Selfie Petugas (Opsional) -->
+                            <label class="border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-xl p-3 flex flex-col items-center justify-center text-center cursor-pointer transition bg-slate-50/40 relative h-28 overflow-hidden">
+                                <input type="file" accept="image/*" capture="user" class="hidden" onchange="previewImage(this, 'prevSelfie')">
+                                <img id="prevSelfie" class="hidden absolute inset-0 w-full h-full object-cover">
+                                <span class="text-[11px] font-medium text-slate-400">Opsional</span>
+                                <i class="fa-solid fa-camera text-blue-600 text-base my-1"></i>
+                                <span class="text-xs font-bold text-slate-800">Selfie petugas</span>
+                                <span class="text-[10px] text-slate-400">buka kamera depan</span>
+                            </label>
+
+                            <!-- Foto 3: Foto Rumah (Opsional) -->
+                            <label class="border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-xl p-3 flex flex-col items-center justify-center text-center cursor-pointer transition bg-slate-50/40 relative h-28 overflow-hidden">
+                                <input type="file" accept="image/*" capture="environment" class="hidden" onchange="previewImage(this, 'prevHouse')">
+                                <img id="prevHouse" class="hidden absolute inset-0 w-full h-full object-cover">
+                                <span class="text-[11px] font-medium text-slate-400">Opsional</span>
+                                <i class="fa-solid fa-camera text-blue-600 text-base my-1"></i>
+                                <span class="text-xs font-bold text-slate-800">Foto rumah</span>
+                                <span class="text-[10px] text-slate-400">buka kamera belakang</span>
+                            </label>
+                        </div>
+                        <p class="text-[11px] text-slate-500 mt-1.5">
+                            Selfie dan foto rumah diambil langsung dari kamera. Tanggal, jam, dan koordinat lokasi tercetak otomatis pada foto.
+                        </p>
+                    </div>
+
+                    <!-- Status Hasil Follow Up -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">
+                            Status hasil follow up <span class="text-rose-500">*</span>
+                        </label>
+                        <select id="statusSelect" required class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2.5 text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="" disabled selected>Pilih status...</option>
+                            <option value="Janji Bayar">Janji Bayar</option>
+                            <option value="Sudah Bayar / Aktif Kembali">Sudah Bayar / Aktif Kembali</option>
+                            <option value="Tidak Ada Respon / Nomor Tidak Aktif">Tidak Ada Respon / Nomor Tidak Aktif</option>
+                            <option value="Minta Putus / Berhenti Berlangganan">Minta Putus / Berhenti Berlangganan</option>
+                            <option value="Kendala Jaringan / Perangkat">Kendala Jaringan / Perangkat</option>
+                        </select>
+                    </div>
+
+                    <!-- Remark Hasil Follow Up -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">
+                            Remark hasil follow up <span class="text-rose-500">*</span>
+                        </label>
+                        <textarea id="remarkInput" required rows="3" placeholder="Ceritakan hasil follow up, misalnya waktu dihubungi dan tanggapan pelanggan" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+
+                    <!-- Modal Footer Buttons -->
+                    <div class="pt-2 pb-3 grid grid-cols-2 gap-3 border-t border-slate-100">
+                        <button type="button" onclick="closeModal()" class="w-full py-2.5 px-4 bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-sm rounded-lg transition">
+                            Batal
+                        </button>
+                        <button type="submit" class="w-full py-2.5 px-4 bg-[#1d63ed] hover:bg-blue-700 text-white font-semibold text-sm rounded-lg shadow-sm transition">
+                            Kirim laporan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC & DATA TEMPLATE -->
+    <script>
+        // Data Dummy Pelanggan (Bisa diganti dengan fetch API / Google Sheets / Firebase)
+        let customers = [
+            { id: 1, code: 'HA314', name: 'Anas Mustashim Billah', phone: '6285879433047', station: 'MARGASARI', isolirDate: '23 Nov 2026', followUpKe: 1, reported: false, statusHasil: '', remark: '' },
+            { id: 2, code: 'HA319', name: 'Siti Nurhaliza Putri', phone: '6281234567890', station: 'MARGASARI', isolirDate: '24 Nov 2026', followUpKe: 1, reported: false, statusHasil: '', remark: '' },
+            { id: 3, code: 'HA322', name: 'Budi Santoso', phone: '6285711223344', station: 'MARGASARI', isolirDate: '24 Nov 2026', followUpKe: 1, reported: false, statusHasil: '', remark: '' },
+            { id: 4, code: 'HA328', name: 'Rina Wati', phone: '6287899887766', station: 'MARGASARI', isolirDate: '25 Nov 2026', followUpKe: 1, reported: true, statusHasil: 'Janji Bayar', remark: 'Pelanggan janji bayar tanggal 10 Desember.' },
+            { id: 5, code: 'TG102', name: 'Ahmad Fauzi', phone: '6281399001122', station: 'TEGAL', isolirDate: '22 Nov 2026', followUpKe: 2, reported: false, statusHasil: '', remark: '' }
+        ];
+
+        let selectedCustomerId = null;
+
+        // Render Daftar Pelanggan & Update Statistik
+        function renderCustomers() {
+            const station = document.getElementById('stationFilter').value;
+            const search = document.getElementById('searchInput').value.toLowerCase();
+            document.getElementById('currentStationTitle').innerText = station;
+
+            const filtered = customers.filter(c => 
+                c.station === station && 
+                (c.name.toLowerCase().includes(search) || c.code.toLowerCase().includes(search))
+            );
+
+            // Update Kartu Statistik
+            const total = filtered.length;
+            const reported = filtered.filter(c => c.reported).length;
+            const unreported = total - reported;
+
+            document.getElementById('statTotal').innerText = total;
+            document.getElementById('statReported').innerText = reported;
+            document.getElementById('statUnreported').innerText = unreported;
+
+            const listContainer = document.getElementById('customerList');
+            listContainer.innerHTML = '';
+
+            if (filtered.length === 0) {
+                listContainer.innerHTML = `<div class="bg-white p-8 rounded-xl border border-slate-200 text-center text-slate-500 text-sm">Tidak ada data pelanggan ditemukan.</div>`;
+                return;
+            }
+
+            filtered.forEach(c => {
+                const statusBadge = c.reported 
+                    ? `<span class="text-xs font-bold text-emerald-600">Sudah dilaporkan</span>`
+                    : `<span class="text-xs font-bold text-amber-600">Belum dilaporkan</span>`;
+
+                const card = `
+                    <div onclick="openModal(${c.id})" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:shadow-md transition cursor-pointer flex items-center justify-between">
+                        <div class="space-y-1">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded">${c.code}</span>
+                                <h4 class="text-sm font-bold text-slate-800">${c.name}</h4>
+                            </div>
+                            <p class="text-xs text-slate-500">HP: ${c.phone} • Isolir: ${c.isolirDate}</p>
+                        </div>
+                        <div class="text-right">
+                            ${statusBadge}
+                            <p class="text-[11px] text-slate-400 mt-0.5">Follow up ke-${c.followUpKe}</p>
+                        </div>
+                    </div>
+                `;
+                listContainer.innerHTML += card;
+            });
+        }
+
+        // Buka Modal
+        function openModal(id) {
+            selectedCustomerId = id;
+            const customer = customers.find(c => c.id === id);
+            if (!customer) return;
+
+            document.getElementById('modalCustomerName').innerText = customer.name;
+            document.getElementById('modalCustomerCode').innerText = customer.code;
+            document.getElementById('modalCustomerPhone').innerText = customer.phone;
+            document.getElementById('modalCustomerPhone').href = `https://wa.me/${customer.phone}`;
+            document.getElementById('modalCustomerStation').innerText = customer.station;
+            document.getElementById('modalIsolirDate').innerText = customer.isolirDate;
+            document.getElementById('modalFollowUpCount').innerText = `Follow up ke-${customer.followUpKe}`;
+
+            // Reset Form
+            document.getElementById('followUpForm').reset();
+            ['prevChat', 'prevSelfie', 'prevHouse'].forEach(imgId => {
+                document.getElementById(imgId).classList.add('hidden');
+            });
+
+            document.getElementById('followUpModal').classList.remove('hidden');
+        }
+
+        // Tutup Modal
+        function closeModal() {
+            document.getElementById('followUpModal').classList.add('hidden');
+            selectedCustomerId = null;
+        }
+
+        // Preview Foto saat diupload
+        function previewImage(input, previewId) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const img = document.getElementById(previewId);
+                    img.src = e.target.result;
+                    img.classList.remove('hidden');
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        // Submit Laporan
+        function submitReport(e) {
+            e.preventDefault();
+            const status = document.getElementById('statusSelect').value;
+            const remark = document.getElementById('remarkInput').value;
+
+            const idx = customers.findIndex(c => c.id === selectedCustomerId);
+            if (idx !== -1) {
+                customers[idx].reported = true;
+                customers[idx].statusHasil = status;
+                customers[idx].remark = remark;
+            }
+
+            alert(`Laporan untuk ${customers[idx].name} (${customers[idx].code}) berhasil dikirim!`);
+            closeModal();
+            renderCustomers();
+        }
+
+        // Download Excel (CSV)
+        function exportToCSV() {
+            const station = document.getElementById('stationFilter').value;
+            const data = customers.filter(c => c.station === station);
+            
+            let csvContent = "data:text/csv;charset=utf-8,Kode,Nama,No HP,Stasiun,Tanggal Isolir,Status Laporan,Hasil Follow Up,Remark\n";
+            data.forEach(row => {
+                const statusLap = row.reported ? "Sudah Dilaporkan" : "Belum Dilaporkan";
+                csvContent += `${row.code},"${row.name}",${row.phone},${row.station},"${row.isolirDate}",${statusLap},"${row.statusHasil}","${row.remark}"\n`;
+            });
+
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", `Laporan_FollowUp_${station}.csv`);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Inisialisasi awal & otomatis buka modal contoh sesuai gambar saat pertama dibuka
+        renderCustomers();
+        openModal(1);
+    </script>
+</body>
+</html>
